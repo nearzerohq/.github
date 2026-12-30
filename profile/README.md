@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://nearzero.dev">Website</a> ·
-  <a href="https://www.linkedin.com/company/nearzerohq">LinkedIn</a> ·
+  <a href="https://nearzero.dev">nearzero.dev</a> ·
+  <a href="https://www.linkedin.com/company/nearzerohq">LinkedIn: nearzerohq</a> ·
   <a href="https://discord.gg/CmnygJepAn">Discord</a> ·
   <a href="https://nearzero.dev/enterprise">Enterprise</a> ·
   <a href="https://nearzero.dev/contact">Contact</a>
@@ -27,6 +27,7 @@ We work in the open. Our code is public, our roadmap is public, and what you run
 
 ### Work with us
 
+- **Follow us.** We post news on LinkedIn as [nearzerohq](https://www.linkedin.com/company/nearzerohq).
 - **Use it.** Look around the [live demo](https://nearzero.dev/demo), then follow the [install guide](https://nearzero.dev/docs/self-hosting).
 - **Build it with us.** Start with a [good first issue](https://github.com/nearzerohq/nearzero/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22), or ask for a feature on the [roadmap](https://nearzero.dev/roadmap).
 - **Talk to us.** Write to support@nearzero.dev, or tell us what you run on the [contact page](https://nearzero.dev/contact).
