@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nearzero.dev">
-    <img src="banner.webp" width="1676" alt="Nearzero. The intelligence layer of modern infrastructure." />
+    <img src="nearzero.webp" width="1676" alt="Nearzero. The intelligence layer of modern infrastructure." />
   </a>
 </p>
 
@@ -20,7 +20,7 @@ We work in the open. Our code is public, our roadmap is public, and what you run
 
 ### What we make
 
-| | |
+| Product | What it is |
 | --- | --- |
 | **[nearzero](https://github.com/nearzerohq/nearzero)** | Our open source platform. It deploys apps, runs databases and manages servers, with an Agent built in. You host it yourself, free, with every feature |
 | **[Nearzero Enterprise](https://nearzero.dev/enterprise)** | The same platform, installed on your servers and run for you by our team |
