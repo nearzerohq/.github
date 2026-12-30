@@ -1,32 +1,33 @@
 <p align="center">
   <a href="https://nearzero.dev">
-    <img src="banner.webp" width="1676" alt="Nearzero. Your servers, taken care of." />
+    <img src="banner.webp" width="1676" alt="Nearzero. The intelligence layer of modern infrastructure." />
   </a>
 </p>
 
-<h3 align="center">The intelligence layer of modern infrastructure</h3>
-
 <p align="center">
   <a href="https://nearzero.dev">Website</a> ·
-  <a href="https://nearzero.dev/demo">Live demo</a> ·
-  <a href="https://nearzero.dev/docs">Docs</a> ·
-  <a href="https://nearzero.dev/roadmap">Roadmap</a> ·
+  <a href="https://www.linkedin.com/company/nearzerohq">LinkedIn</a> ·
   <a href="https://discord.gg/CmnygJepAn">Discord</a> ·
-  <a href="https://www.linkedin.com/company/nearzerohq">LinkedIn</a>
+  <a href="https://nearzero.dev/enterprise">Enterprise</a> ·
+  <a href="https://nearzero.dev/contact">Contact</a>
 </p>
 
-[Nearzero](https://github.com/nearzerohq/nearzero) is an open source, agentic infrastructure management platform for the modern web. It runs on servers you own, and everything is in one place: your apps, databases, domains, backups and the servers themselves.
+### About us
 
-- **Deploy from Git.** Push, and your app is live on HTTPS. A failed build never replaces the version that's running.
-- **Keep your data safe.** Scheduled backups of databases and volumes to storage you choose, with a Restore button on every one.
-- **Ask the Agent.** Say what you need in plain words. It deploys, finds out why something failed and works on your servers, inside the rules you set.
+Nearzero is a software company. We build tools that understand servers and look after them, so a team can run its own infrastructure without a person on call for every deploy, backup and certificate.
 
-Install it on a Linux server with one command:
+We work in the open. Our code is public, our roadmap is public, and what you run stays on servers you own.
 
-```bash
-curl -fsSL https://cdn.nearzero.dev/install.sh | sudo bash
-```
+### What we make
 
-### Take part
+| | |
+| --- | --- |
+| **[nearzero](https://github.com/nearzerohq/nearzero)** | Our open source platform. It deploys apps, runs databases and manages servers, with an Agent built in. You host it yourself, free, with every feature |
+| **[Nearzero Enterprise](https://nearzero.dev/enterprise)** | The same platform, installed on your servers and run for you by our team |
 
-Pick an issue marked [good first issue](https://github.com/nearzerohq/nearzero/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22), read [CONTRIBUTING.md](https://github.com/nearzerohq/nearzero/blob/main/CONTRIBUTING.md), or say hello on [Discord](https://discord.gg/CmnygJepAn).
+### Work with us
+
+- **Use it.** Look around the [live demo](https://nearzero.dev/demo), then follow the [install guide](https://nearzero.dev/docs/self-hosting).
+- **Build it with us.** Start with a [good first issue](https://github.com/nearzerohq/nearzero/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22), or ask for a feature on the [roadmap](https://nearzero.dev/roadmap).
+- **Talk to us.** Write to support@nearzero.dev, or tell us what you run on the [contact page](https://nearzero.dev/contact).
+- **Report a security problem.** Do it [privately](https://github.com/nearzerohq/nearzero/security/advisories/new), never in a public issue.
